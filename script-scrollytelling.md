@@ -37,15 +37,12 @@
 [Interactie: de lezer kiest naast wie hij of zij gaat zitten. Met de knop "⇄ Wissel de feeds" ruil je de feeds om.]
 
 **LEEST**
-▸ Het is verkiezingsavond. Noor en Daan zitten samen op de bank. Op tv begint de uitslagenavond.
-▸ Ze zijn het niet altijd met elkaar eens. Maar ze kijken naar hetzelfde programma en horen dezelfde cijfers. Ze delen dezelfde avond.
-▸ Jij zit er ook bij. **Naast wie ga jij zitten?** [knoppen: Naast Noor / Naast Daan]
-▸ Tijdens de reclame pakken ze allebei hun telefoon. Ze openen dezelfde app.
-▸ Noor ziet de opkomstcijfers en een factcheck. Rustige, nuttige informatie.
-▸ Bij Daan ziet het er heel anders uit. Boze filmpjes. Hoofdletters. Eén woord komt steeds terug… [groot woord: **FRAUDE?!**]
-▸ Hun feeds lijken op twee verschillende avonden te gaan. Terwijl ze naast elkaar zitten.
+▸ Het is verkiezingsavond. Noor en Daan zitten samen op de bank. Ze kijken naar dezelfde uitslagen.
+▸ Jij zit er ook bij. **Naast wie ga jij zitten?** [knop: Naast Noor] [knop: Naast Daan]
+▸ Tijdens de reclame pakken ze hun telefoon. Zelfde app. Noor ziet opkomstcijfers en een factcheck.
+▸ Daan ziet boze filmpjes en hoofdletters. Eén woord komt steeds terug…
 ▸ Een halve meter afstand. **Twee informatiewerelden.**
-▸ **Hoe kan dat?** Om dat te snappen, moeten we eerst weten wie bepaalt wat er op hun scherm staat.
+▸ **Hoe kan dat?** Daarvoor moeten we eerst weten wie kiest wat er op hun scherm staat.
 
 ---
 
@@ -55,15 +52,11 @@
 **ZIET:** een animatie in drie delen: links een wolk van "miljoenen berichten" (blauw = feit, rood = fel), in het midden een blok met eerst **👤 REDACTIE** en daarna **⚙️ ALGORITME**, rechts **jouw feed**. Berichten stromen door het algoritme: een paar komen in je feed, de rest valt weg ("de rest zie je nooit"). Daarna gaan labels terug van je feed naar het algoritme (*👆 klik, ⏱ 14 sec, 😡 boos*), loopt er een €-teller op en verschijnt boven het algoritme: ~~Is dit waar?~~ **Houdt dit je vast? ✓**
 
 **LEEST**
-▸ Elke dag worden er miljoenen berichten geplaatst. Filmpjes, nieuws, memes, meningen. Niemand kan dat allemaal zien. Er moet dus een **keuze** gemaakt worden.
-▸ Vroeger deden mensen dat. De redactie van een krant of het journaal koos wat belangrijk genoeg was om te laten zien (*gatekeeping*, Laufer & Nissenbaum, 2023).
-▸ Op sociale media doet een **algoritme** dat werk. Een algoritme is een set regels die een computer uitvoert (*algoritme*, Laufer & Nissenbaum, 2023).
-▸ Het algoritme kijkt naar alle berichten en kiest er een paar uit voor **jouw** feed. De rest zie je nooit.
-▸ Hoe kiest het? Het kijkt naar wat jij eerder deed. Waar je op klikte. Wat je likete. Hoe lang je naar een filmpje keek (*kliks, scrolls en kijktijd*, Laufer & Nissenbaum).
-▸ Daarmee voorspelt het welke berichten jou het langst **vasthouden**. Die zet het bovenaan. [Kijk naar de feed: welke kleur wint?]
-▸ Waarom? Platforms verdienen geld met advertenties. Hoe langer jij scrolt, hoe meer advertenties je ziet (*aandachtseconomie*).
-▸ Het algoritme vraagt dus niet: *is dit waar?* Het vraagt: **houdt dit je vast?** (*engagement-gedreven logica*, Laufer & Nissenbaum, 2023)
-▸ Bij Noor en Daan maakte het algoritme zo twee heel verschillende keuzes. Hoe snel gaat dat? **Probeer het zelf.**
+▸ Elke dag verschijnen er miljoenen berichten. Niemand kan ze allemaal zien. Er moet dus gekozen worden. Vroeger deed een redactie dat *(gatekeeping, Laufer & Nissenbaum, 2023)*.
+▸ Op sociale media kiest een **algoritme**: een set regels die een computer uitvoert. Het kiest een paar berichten voor jouw feed. De rest zie je nooit *(Laufer & Nissenbaum, 2023)*.
+▸ Het kijkt naar wat jij deed: kliks, likes, kijktijd. Zo voorspelt het wat jou het langst **vasthoudt** *(Laufer & Nissenbaum)*. [Kijk naar de feed: welke kleur wint?]
+▸ Want hoe langer jij scrolt, hoe meer advertenties je ziet *(aandachtseconomie)*. Het algoritme vraagt dus niet: *is dit waar?* Maar: **houdt dit je vast?** *(engagement-gedreven logica, Laufer & Nissenbaum, 2023)*
+▸ Hoe snel gaat dat? **Probeer het zelf.**
 
 ---
 
@@ -88,20 +81,14 @@ Maar wat betekent dit voor een hele samenleving? Daarvoor gaan we naar Castells.
 [Interactie: de knoppen "😡 Reageer boos" en "📊 Deel een feit".]
 
 **LEEST**
-▸ Het algoritme kiest dus wat jij ziet. Maar waar gebeurt dat precies? En wat doet het met een hele samenleving? Daarvoor gebruiken we de socioloog **Manuel Castells**. Hij noemt onze tijd de **netwerksamenleving**: een samenleving die draait op digitale netwerken (*Network Society*, Castells, 2004).
-▸ Castells zegt: we leven in twee soorten ruimte tegelijk. De eerste ken je: je huis, de bank, de straat. Daar ontmoet je mensen echt (*Space of Places*).
-▸ De tweede ruimte zie je niet. Het is de stroom van data die over alles heen ligt: berichten, filmpjes, likes. Dáár wordt bepaald wat er rondgaat (*Space of Flows*).
-▸ Noor en Daan zitten samen in de ruimte van plaatsen: op de bank. Maar in de ruimte van stromen zitten ze op een heel andere plek.
-▸ Netwerken werken volgens Castells met een simpele regel: je hoort erbij of niet. **Erin of eruit** (*binaire logica van in- en uitsluiting*, Castells).
-▸ Het algoritme is de poortwachter in die stroom. Het bepaalt welke berichten doorstromen en welke stranden. Het vergroten van het bereik van sommige berichten heet **algoritmische amplificatie** (Laufer & Nissenbaum, 2023).
-▸ Je zag het in hoofdstuk 2: het algoritme stuurt op aandacht. Dus worden berichten opgehoogd die mensen vasthouden. Volgens Laufer & Nissenbaum zijn dat vaak berichten die kort, simpel, omstreden of fel zijn. Of ze kloppen, is bijzaak (*engagement-gedreven logica*).
-▸ **Tommaso Venturini** legt uit waarom juist boosheid wint. Online communicatie lijkt weer op praten: snel, emotioneel en vluchtig. Net als in culturen zonder schrift (*secundaire oraliteit*, Venturini, 2021).
-▸ In zo'n snelle stroom valt alleen het felste op. Berichten die schrik of woede opwekken, gaan verder en sneller. Venturini noemt dat de brandstof van de aandachtseconomie (Venturini, 2021). In één woord… [groot woord: **OUTRAGE**]
-▸ Zo ontstaat een vliegwiel. Een boos bericht krijgt reacties. Het algoritme ziet die reacties en laat het aan nóg meer mensen zien. Die worden ook boos (*zelfversterkende amplificatie*, Laufer & Nissenbaum). [Probeer de knoppen.]
+▸ Wat doet dit met een hele samenleving? Socioloog **Manuel Castells** noemt onze tijd de **netwerksamenleving** *(Network Society, Castells, 2004)*. We leven in twee ruimtes tegelijk. De eerste is de echte plek: je huis, de bank *(Space of Places)*.
+▸ De tweede is de onzichtbare stroom van data. Daar wordt bepaald wat rondgaat *(Space of Flows)*. Noor en Daan zitten op dezelfde bank, maar in de stroom ver uit elkaar.
+▸ In netwerken geldt: **erin of eruit** *(binaire logica, Castells)*. Het algoritme is de poortwachter. Het vergroot het bereik van sommige berichten: **algoritmische amplificatie** *(Laufer & Nissenbaum, 2023)*.
+▸ Welke berichten? Die ons vasthouden: kort, simpel en fel. Online praten we weer zoals vroeger: snel, emotioneel en vluchtig *(secundaire oraliteit, Venturini, 2021)*.
+▸ Daarin wint wat schrik of woede opwekt. Dat is de brandstof van de aandachtseconomie *(Venturini, 2021)*. In één woord…
+▸ Zo draait een vliegwiel: boos bericht → reacties → meer bereik → meer boosheid *(zelfversterkende amplificatie, Laufer & Nissenbaum)*. [Probeer het: *😡 Reageer boos* of *📊 Deel een feit*.]
 ▸ **Antwoord op de tentamenvraag:**
-In de netwerksamenleving bepaalt de ruimte van stromen wat we zien (*Castells*). Algoritmes beslissen in die stroom wat erin mag en wat eruit gaat.
-Omdat ze sturen op aandacht, maken ze boze en polariserende berichten groter (*amplificatie*, Laufer & Nissenbaum) en zakken rustige feiten weg (*Venturini*).
-Zo lijken tegenstellingen groter en feller dan ze zijn. Mensen op dezelfde bank drijven uit elkaar.
+In de netwerksamenleving bepaalt de stroom van data wat we zien *(Space of Flows, Castells)*. Algoritmes beslissen wat erin mag. Omdat ze sturen op aandacht, maken ze felle berichten groter *(amplificatie, Laufer & Nissenbaum)* en zakken rustige feiten weg *(Venturini)*. Zo lijken tegenstellingen groter dan ze zijn.
 
 ---
 
@@ -116,34 +103,25 @@ Zo lijken tegenstellingen groter en feller dan ze zijn. Mensen op dezelfde bank 
 - **Laag 3:** het beeld kleurt rood (het filter) en er schuift een bril over (de tweede werkelijkheid).
 
 **LEEST**
-▸ Algoritmes kiezen dus wat we zien. Maar veranderen ze ook **hoe** we kijken? Drie denkers helpen ons dat te begrijpen. Elk voegt een laag toe: een **kader**, een **medium** en een **filter**.
-▸ We beginnen bij een gewoon raam. Zo denken we vaak over techniek: het laat de wereld zien zoals hij is. Een telefoon is dan gewoon een hulpmiddel. Wat je ermee doet, bepaal je zelf.
-
-**Laag 1 van 3 · het kader (Heidegger)**
-▸ De Duitse filosoof **Martin Heidegger** dacht daar anders over. In 1954 schreef hij een beroemd essay over techniek (*Die Frage nach der Technik*, Heidegger, 1954).
-▸ Hij zegt: techniek is wel een hulpmiddel, maar dat is niet het hele verhaal. Wie techniek **neutraal** noemt, wordt juist blind voor wat techniek met ons doet (*niet-neutraliteit van techniek*, Heidegger).
-▸ Volgens Heidegger is moderne techniek vooral een **manier van kijken**. Het zet een kader om de wereld. Hij noemt dat *Gestell* (*Gestell / Enframing*).
-▸ Binnen dat kader zien we alles als iets wat je kunt **gebruiken**. Een rivier is dan niet meer gewoon een rivier, maar een bron van stroom. Een bos is een stapel hout. Een mens is personeel.
-▸ Heidegger noemt dat *Bestand*: alles wordt een **voorraad** die klaarstaat om gebruikt te worden, net als spullen in een magazijn (*Bestand / standing-reserve*).
-▸ Kijk nu met die bril naar een app. Voor het platform ben jij ook een voorraad: van aandacht, kliks en data. Jouw kijktijd wordt verkocht aan adverteerders (*eigen toepassing van Heidegger op algoritmes*).
-
-**Laag 2 van 3 · het medium (McLuhan)**
-▸ De tweede denker is **Marshall McLuhan**, een Canadese mediatheoreticus. In 1964 schreef hij: **"The medium is the message"** (McLuhan, *Understanding Media*, 1964).
-▸ Hij bedoelt: het gaat niet alleen om *wat* er in een medium staat. Het medium zelf verandert hoe we leven. De smartphone verandert hoe we nieuws krijgen: altijd, overal en in korte stukjes.
-▸ McLuhan voorspelde ook dat elektronische media de wereld één groot dorp zouden maken (*Global Village*). Maar kijk naar Noor en Daan: zelfde dorp, andere straten.
-
-**Laag 3 van 3 · het filter (Mensinga)**
-▸ De derde denker is **Albert Mensinga**. In 2025 schreef hij een reactie op McLuhan: **"The filter is the message"** (Mensinga, 2025).
-▸ Zijn punt: er zijn nu zóveel berichten, dat niet het medium het verschil maakt. Het verschil zit in het **filter** dat bepaalt wat je ziet. En dat filter is het algoritme uit hoofdstuk 2.
-▸ Daardoor draagt iedereen volgens Mensinga een **tweede werkelijkheid** met zich mee: een wereld op maat die altijd bij je is. Het filter laat vooral zien wat je al denkt, en haalt twijfel weg (*het filter als comfortzone*, Mensinga).
-▸ *(groot)* **Wat jij ziet, wordt jouw waarheid.**
+▸ Algoritmes kiezen wat we zien. Maar veranderen ze ook **hoe** we kijken? Drie denkers, drie lagen: een **kader**, een **medium** en een **filter**.
+▸ **Laag 1 van 3 · het kader**
+We zien techniek vaak als een raam: een neutraal hulpmiddel. De Duitse filosoof **Martin Heidegger** zegt: wie dat denkt, ziet niet wat techniek met ons doet *(Die Frage nach der Technik, Heidegger, 1954)*.
+▸ Techniek is volgens hem een **manier van kijken**: een kader om de wereld *(Gestell)*.
+▸ In dat kader wordt alles een **voorraad**: iets dat klaarstaat om gebruikt te worden, zoals spullen in een magazijn. Een rivier wordt stroom, een bos wordt hout *(Bestand)*.
+▸ Voor een app ben **jij** die voorraad: aandacht, kliks en data. Je kijktijd wordt verkocht aan adverteerders *(eigen toepassing van Heidegger)*.
+▸ **Laag 2 van 3 · het medium**
+**Marshall McLuhan**: **“The medium is the message”** *(McLuhan, 1964)*. Niet alleen de inhoud, ook het medium zelf verandert ons. De smartphone geeft nieuws altijd, overal en in korte stukjes.
+▸ McLuhan voorspelde één wereld-dorp *(Global Village)*. Maar Noor en Daan wonen in hetzelfde dorp, in andere straten.
+▸ **Laag 3 van 3 · het filter**
+**Albert Mensinga** reageert: **“The filter is the message”** *(Mensinga, 2025)*. Er is zoveel informatie dat het filter het verschil maakt. Dat filter is het algoritme.
+▸ Zo draagt iedereen een **tweede werkelijkheid** mee: een wereld op maat die vooral laat zien wat je al denkt *(Mensinga)*. **Wat jij ziet, wordt jouw waarheid.**
 ▸ **Antwoord op de tentamenvraag:**
-Technologie is geen neutraal raam naar de wereld. Ze verandert onze blik in drie lagen:
-- **Kader:** techniek laat alles zien als bruikbare voorraad, ook jou (*Gestell en Bestand*, Heidegger).
-- **Medium:** de vorm van het medium verandert hoe we leven en denken (*The medium is the message*, McLuhan).
-- **Filter:** het algoritme kiest welk stuk wereld we zien (*The filter is the message*, Mensinga).
+Technologie is geen neutraal raam. Ze verandert onze blik in drie lagen:
+- **Kader:** alles wordt bruikbare voorraad, ook jij *(Gestell en Bestand, Heidegger)*.
+- **Medium:** de vorm van het medium verandert hoe we leven *(McLuhan)*.
+- **Filter:** het algoritme kiest welk stuk wereld we zien *(Mensinga)*.
 
-*Overgang:* Maar als iedereen een eigen werkelijkheid heeft, wat gebeurt er dan met een samenleving?
+*Overgang:* Maar wat gebeurt er als iedereen een eigen werkelijkheid heeft?
 
 ---
 
@@ -160,21 +138,17 @@ Technologie is geen neutraal raam naar de wereld. Ze verandert onze blik in drie
 7. Noor en Daan worden aangewezen in verschillende bubbels. Bij de persoon die de lezer koos staat "· jouw kant".
 
 **LEEST**
-▸ Dit is een samenleving als netwerk. Elke stip is een mens. De lijnen zijn contacten. In het midden staan de **ankers** die iedereen deelt: wetenschap, journalistiek, rechtspraak en de verkiezingsuitslag.
-▸ Je zou denken: het probleem is nepnieuws. Haal de foute berichten weg en klaar. Maar volgens **Laufer & Nissenbaum** is een nepbericht maar een **symptoom**. De echte ziekte zit dieper (*Algorithmic Displacement of Social Trust*, 2023).
-▸ Platforms geven miljarden uit om slechte berichten weg te halen. Laufer & Nissenbaum vergelijken dat met **whack-a-mole**. [Probeer het: klik op de rode stippen.]
-▸ Merk je het? Sla je er één weg, dan komen er nieuwe. Want het algoritme dat ze groot maakt, blijft gewoon draaien (Laufer & Nissenbaum).
-▸ Wat is dan de ziekte? Een samenleving heeft **processen** om te bepalen wat waar is. Journalisten die bronnen checken. Wetenschappers die elkaars werk controleren. Regels voor het tellen van stemmen (*epistemische processen*, Laufer & Nissenbaum).
-▸ Die processen zijn in honderden jaren gegroeid. Ze geven ons een **reden om te vertrouwen**, ook als we iets niet zelf kunnen nagaan.
-▸ Algoritmes duwen die processen langzaam opzij. Laufer & Nissenbaum vergelijken ze met een **invasieve soort**: een plant die andere planten verstikt. Het algoritme neemt de plek in van de krant en de encyclopedie. Maar het doel is geen waarheid. Het doel is aandacht.
-▸ Een echt voorbeeld: de Amerikaanse verkiezingen van 2024. Er gingen veel valse berichten rond over beide kandidaten (Steffen, DW, 2024).
-▸ Onderzoekers telden dat misleidende posts van Elon Musk over de verkiezingen **2 miljard keer** waren bekeken (Steffen, DW, naar CCDH).
-▸ Veranderde dat hoe mensen stemden? Volgens de experts is dat niet zeker. Wel versterkte het wat mensen al geloofden (Steffen, DW).
-▸ Volgens onderzoeker Katja Muñoz is het echte doel van desinformatie iets anders: het **vertrouwen** in media en democratie verzwakken (Muñoz, in Steffen, DW). Wie overal rommel ziet, gelooft niemand meer. Influencers en podcasters vullen het gat.
-▸ Laufer & Nissenbaum gebruiken hiervoor een oud verhaal. Mensen bouwden samen een toren tot in de hemel. Tot ze ineens allemaal een andere taal spraken en elkaar niet meer begrepen…
-▸ [groot woord: **BABEL**] Een moderne **Toren van Babel**. Groepen zijn het niet meer oneens over meningen, maar over feiten. Er is geen **gedeelde basis** meer (Laufer & Nissenbaum, 2023).
-▸ Terug naar Noor en Daan. Het probleem is niet alleen dat Daan nepnieuws ziet. Het probleem is dat ze samen geen bron meer hebben die ze allebei vertrouwen.
-▸ *(groot)* **Dát is de erosie van sociale hechtheid.** Niet minder informatie, maar minder gedeelde werkelijkheid. En minder vertrouwen in elkaar.
+▸ Dit is een samenleving als netwerk. Elke stip is een mens. In het midden staan de **ankers** die iedereen deelt: wetenschap, journalistiek, rechtspraak, de verkiezingsuitslag.
+▸ Is nepnieuws het probleem? Volgens **Laufer & Nissenbaum** is het maar een **symptoom** *(Algorithmic Displacement of Social Trust, 2023)*.
+▸ Platforms halen nepberichten weg. Laufer & Nissenbaum noemen dat **whack-a-mole**. [Probeer het: klik op de rode stippen.]
+▸ Sla je er één weg, dan komen er nieuwe. Het algoritme dat ze groot maakt, blijft draaien.
+▸ De echte ziekte zit dieper. Een samenleving heeft **processen** om te bepalen wat waar is: journalisten die bronnen checken, wetenschappers die elkaar controleren *(epistemische processen, Laufer & Nissenbaum)*. Die geven ons een reden om te vertrouwen.
+▸ Algoritmes duwen die processen opzij, als een **invasieve soort** *(Laufer & Nissenbaum)*. Ze nemen de plek in van de krant, maar hun doel is aandacht, geen waarheid.
+▸ Voorbeeld: de Amerikaanse verkiezingen van 2024. Misleidende posts van Elon Musk werden **2 miljard keer** bekeken *(Steffen, DW, 2024, naar CCDH)*.
+▸ Of dat stemmen veranderde, is niet zeker. Maar volgens Katja Muñoz is het doel van desinformatie: **vertrouwen** in media en democratie verzwakken *(Muñoz, in Steffen, DW)*.
+▸ Laufer & Nissenbaum gebruiken een oud verhaal. Mensen bouwden samen een toren tot in de hemel. Tot ze elkaars taal niet meer spraken…
+▸ Een moderne **Toren van Babel**. Groepen zijn het niet meer oneens over meningen, maar over feiten *(Laufer & Nissenbaum, 2023)*.
+▸ Dát is de erosie van *sociale hechtheid.* Noor en Daan hebben geen bron meer die ze allebei vertrouwen.
 
 ---
 
@@ -185,17 +159,18 @@ Technologie is geen neutraal raam naar de wereld. Ze verandert onze blik in drie
 [Interactie: met de knop "🌉 Bouw een brug" bouw je zelf witte bruggen.]
 
 **LEEST**
-▸ Is dit onvermijdelijk? **Nee.** Algoritmes zijn door mensen gemaakt. Dus mensen kunnen ze ook anders maken.
-▸ **Wat we zagen:**
-- Een algoritme kiest wat jij ziet, en stuurt op aandacht (Laufer & Nissenbaum).
-- In de netwerksamenleving vergroot het tegenstellingen (Castells; amplificatie; Venturini).
-- Het verandert hoe we kijken: kader, medium, filter (Heidegger; McLuhan; Mensinga).
-- En het sloopt het vertrouwen dat ons bij elkaar houdt (Laufer & Nissenbaum; Steffen/DW).
-▸ **1 · Kijk kritisch.** Weet dat je feed een filter is en geen raam. Vraag bij een bericht niet alleen *klopt dit?*, maar ook: **waarom zie ik dit, en waarom nu?** (*kritische media- en AI-geletterdheid*)
-▸ **2 · Bescherm de processen.** Steun wat ons helpt de waarheid te vinden: journalistiek met bronnen, factcheckers, wetenschap en onderwijs. Algoritmes mogen helpen, maar ze mogen die processen niet verdringen (Laufer & Nissenbaum).
-▸ **3 · Ontwerp anders.** Een algoritme kan op meer sturen dan schermtijd. Bijvoorbeeld op betrouwbaarheid, verschillende kanten van een verhaal, en verbinding tussen groepen (*algoritmes op basis van publieke waarden / value-sensitive design*).
-▸ McLuhan droomde van een **Global Village** (McLuhan). Dat dorp kan er nog komen. Maar dan moeten we zelf bruggen bouwen: tussen bubbels, tussen bronnen, en tussen mensen op dezelfde bank. [knop: 🌉 Bouw een brug]
-▸ **Slotzin (groot, gecentreerd):** *Het filter is de boodschap. Maar wij kiezen nog steeds wat we ermee doen.*
+▸ Is dit onvermijdelijk? **Nee.** Algoritmes zijn mensenwerk.
+- Een algoritme stuurt op aandacht *(Laufer & Nissenbaum)*.
+- Het vergroot tegenstellingen *(Castells; Venturini)*.
+- Het verandert hoe we kijken *(Heidegger; McLuhan; Mensinga)*.
+- Het sloopt vertrouwen *(Laufer & Nissenbaum; Steffen/DW)*.
+▸ **1 · Kijk kritisch**
+Je feed is een filter, geen raam. Vraag: **waarom zie ik dit, en waarom nu?** *(media- en AI-geletterdheid)*
+▸ **2 · Bescherm de processen**
+Steun journalistiek, factcheckers en wetenschap. Algoritmes mogen helpen, maar niet verdringen *(Laufer & Nissenbaum)*.
+▸ **3 · Ontwerp anders**
+Laat algoritmes ook sturen op betrouwbaarheid en verbinding, niet alleen op schermtijd *(value-sensitive design)*.
+▸ De **Global Village** kan er nog komen *(McLuhan)*. Maar dan moeten we zelf bruggen bouwen. [knop: 🌉 Bouw een brug]
 
 ---
 
