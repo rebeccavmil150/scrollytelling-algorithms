@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zelfde bank, andere wereld</title>
+  <meta name="description" content="Scrollytelling over algoritmes, amplificatie en de erosie van sociale hechtheid in de netwerksamenleving.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><div class="progress__bar"></div></div>
+<div class="slam" aria-hidden="true"><span></span></div>
+<button class="sound-btn" type="button" aria-pressed="false">🔇 Geluid uit</button>
+
+<nav class="dots" aria-label="Hoofdstukken">
+  <a href="#intro" data-label="Start"></a>
+  <a href="#h1" data-label="1 · Zelfde bank"></a>
+  <a href="#h2" data-label="2 · Wie kiest wat jij ziet?"></a>
+  <a href="#feedgame" data-label="Jouw feed"></a>
+  <a href="#h3" data-label="3 · De netwerksamenleving"></a>
+  <a href="#h4" data-label="4 · Het scherm is geen raam"></a>
+  <a href="#h5" data-label="5 · Uit elkaar"></a>
+  <a href="#h6" data-label="6 · Bruggen bouwen"></a>
+  <a href="#bronnen" data-label="Bronnen"></a>
+</nav>
+
+<!-- ===================== OPENING ===================== -->
+<header id="intro" class="intro">
+  <div class="intro__phone" aria-hidden="true"><span></span></div>
+  <p class="kicker">Society &amp; Media · Algoritmes en versplintering</p>
+  <h1>Zelfde bank,<br><em>andere wereld.</em></h1>
+  <p class="intro__sub">Hoe algoritmes onze samenleving uit elkaar trekken.</p>
+  <ol class="intro__toc">
+    <li>Zelfde bank</li>
+    <li>Wie kiest wat jij ziet?</li>
+    <li>De netwerksamenleving</li>
+    <li>Het scherm is geen raam</li>
+    <li>Uit elkaar</li>
+    <li>Bruggen bouwen</li>
+  </ol>
+  <p class="intro__tip">Tip: zet het 🔊 geluid aan, linksonder.</p>
+  <p class="scroll-hint">scroll <span>↓</span></p>
+</header>
+
+<!-- ===================== HOOFDSTUK 1 ===================== -->
+<section id="h1" class="chapter">
+  <p class="chapter__num">1</p>
+  <h2 class="chapter__title">Zelfde bank</h2>
+  <p class="chapter__q">Twee mensen. Eén avond. Twee werelden.</p>
+</section>
+
+<section id="casus" class="scrolly">
+  <div class="stage">
+    <div class="stage__inner casus-stage">
+      <svg class="room" viewBox="0 0 400 300" aria-label="Woonkamer van bovenaf: twee mensen op een bank kijken naar de tv">
+        <rect x="20" y="20" width="360" height="260" rx="10" class="room__floor"/>
+        <rect x="110" y="34" width="180" height="16" rx="3" class="room__tv"/>
+        <text x="200" y="68" class="room__label">uitslagenavond</text>
+        <rect x="70" y="190" width="260" height="70" rx="18" class="room__couch"/>
+        <rect x="80" y="198" width="240" height="40" rx="12" class="room__seat"/>
+        <circle cx="160" cy="214" r="16" class="room__head room__head--noor"/>
+        <circle cx="240" cy="214" r="16" class="room__head room__head--daan"/>
+        <circle cx="160" cy="214" r="24" class="room__you room__you--noor"/>
+        <circle cx="240" cy="214" r="24" class="room__you room__you--daan"/>
+        <text x="160" y="270" class="room__name">Noor</text>
+        <text x="240" y="270" class="room__name">Daan</text>
+      </svg>
+
+      <div class="phones">
+        <div class="phone phone--noor">
+          <div class="phone__top">Noor <em class="you-tag">· jij kijkt mee</em></div>
+          <ul class="feed" data-feed="noor">
+            <li class="post post--calm"><b>📊 Opkomst tot nu toe</b><span>71%, hoger dan vorige keer</span></li>
+            <li class="post post--calm"><b>✅ Factcheck</b><span>Nee, je kunt niet twee keer stemmen.</span></li>
+            <li class="post post--fun"><b>😂 meme</b><span>Lijsttrekker struikelt over de microfoonkabel</span></li>
+            <li class="post post--calm"><b>📈 Exitpoll</b><span>Nek-aan-nekrace tussen de grootste twee</span></li>
+          </ul>
+        </div>
+        <div class="algo-tag">algoritme</div>
+        <div class="phone phone--daan">
+          <div class="phone__top">Daan <em class="you-tag">· jij kijkt mee</em></div>
+          <ul class="feed" data-feed="daan">
+            <li class="post post--rage"><b>🚨 STEMBUREAU GEHACKT?!</b><span>1,2 mln. weergaven</span></li>
+            <li class="post post--rage"><b>😡 "Ze willen jou niet laten stemmen"</b><span>▶ video · man in auto</span></li>
+            <li class="post post--rage"><b>⚠️ FRAUDE. DELEN VOORDAT HET WEG IS</b><span>Wat de media je niet vertellen…</span></li>
+            <li class="post post--rage"><b>🔥 Zij liegen. Wij niet.</b><span>84k reacties</span></li>
+          </ul>
+        </div>
+        <div class="distance"><span>± 50 cm</span><span class="distance__sub">twee informatiewerelden</span></div>
+      </div>
+      <button class="swap-btn" type="button">⇄ Wissel de feeds</button>
+    </div>
+  </div>
+
+  <div class="steps">
+    <div class="step" data-v=""><div class="card">
+      <p>Het is verkiezingsavond. Noor en Daan zitten samen op de bank. Op tv begint de uitslagenavond.</p>
+    </div></div>
+    <div class="step" data-v=""><div class="card">
+      <p>Ze zijn het niet altijd met elkaar eens. Maar ze kijken naar hetzelfde programma en horen dezelfde cijfers. Ze delen dezelfde avond.</p>
+    </div></div>
+    <div class="step" data-v=""><div class="card card--choice">
+      <p>Jij zit er ook bij. <strong>Naast wie ga jij zitten?</strong></p>
+      <div class="choice">
+        <button type="button" data-choose="noor">Naast Noor</button>
+        <button type="button" data-choose="daan">Naast Daan</button>
+      </div>
+      <p class="choice__done" hidden></p>
+    </div></div>
+    <div class="step" data-v="phones pn:1 pd:1"><div class="card">
+      <p>Tijdens de reclame pakken ze allebei hun telefoon. Ze openen dezelfde app.</p>
+    </div></div>
+    <div class="step" data-v="phones pn:2 pd:1"><div class="card">
+      <p>Noor ziet de opkomstcijfers en een factcheck. Rustige, nuttige informatie.</p>
+    </div></div>
+    <div class="step" data-v="phones pn:2 pd:3 glitch" data-slam="FRAUDE?!"><div class="card">
+      <p>Bij Daan ziet het er heel anders uit. Boze filmpjes. Hoofdletters. Eén woord komt steeds terug…</p>
+    </div></div>
+    <div class="step" data-v="phones pn:4 pd:4 glitch"><div class="card">
+      <p>Hun feeds lijken op twee verschillende avonden te gaan. Terwijl ze naast elkaar zitten.</p>
+    </div></div>
+    <div class="step" data-v="phones pn:4 pd:4 apart"><div class="card">
+      <p>Een halve meter afstand. <strong>Twee informatiewerelden.</strong></p>
+    </div></div>
+    <div class="step" data-v="phones pn:4 pd:4 apart algo question"><div class="card card--question">
+      <p><strong>Hoe kan dat?</strong></p>
+      <p>Om dat te snappen, moeten we eerst weten wie bepaalt wat er op hun scherm staat.</p>
+    </div></div>
+  </div>
+</section>
+
+<!-- ===================== HOOFDSTUK 2 ===================== -->
+<section id="h2" class="chapter">
+  <p class="chapter__num">2</p>
+  <h2 class="chapter__title">Wie kiest wat jij ziet?</h2>
+  <p class="chapter__q">Hoe een algoritme werkt.</p>
+</section>
+
+<section id="algoritme" class="scrolly">
+  <div class="stage">
+    <div class="stage__inner funnel-stage">
+      <canvas class="funnel-canvas" aria-label="Animatie: miljoenen berichten gaan door een algoritme; alleen een paar komen in jouw feed"></canvas>
+    </div>
+  </div>
+
+  <div class="steps">
+    <div class="step" data-v="cloud"><div class="card">
+      <p>Elke dag worden er miljoenen berichten geplaatst. Filmpjes, nieuws, memes, meningen.</p>
+      <p>Niemand kan dat allemaal zien. Er moet dus een <strong>keuze</strong> gemaakt worden.</p>
+    </div></div>
+    <div class="step" data-v="cloud box editor"><div class="card">
+      <p>Vroeger deden mensen dat. De redactie van een krant of het journaal koos wat belangrijk genoeg was om te laten zien <span class="th">(gatekeeping, Laufer &amp; Nissenbaum, 2023)</span>.</p>
+    </div></div>
+    <div class="step" data-v="cloud box"><div class="card">
+      <p>Op sociale media doet een <strong>algoritme</strong> dat werk. Een algoritme is een set regels die een computer uitvoert <span class="th">(algoritme, Laufer &amp; Nissenbaum, 2023)</span>.</p>
+    </div></div>
+    <div class="step" data-v="cloud box flow"><div class="card">
+      <p>Het algoritme kijkt naar alle berichten en kiest er een paar uit voor <strong>jouw</strong> feed. De rest zie je nooit.</p>
+    </div></div>
+    <div class="step" data-v="cloud box flow chips"><div class="card">
+      <p>Hoe kiest het? Het kijkt naar wat jij eerder deed. Waar je op klikte. Wat je likete. Hoe lang je naar een filmpje keek <span class="th">(kliks, scrolls en kijktijd, Laufer &amp; Nissenbaum)</span>.</p>
+    </div></div>
+    <div class="step" data-v="cloud box flow chips bias"><div class="card">
+      <p>Daarmee voorspelt het welke berichten jou het langst <strong>vasthouden</strong>. Die zet het bovenaan.</p>
+      <p class="hint">Kijk naar de feed: welke kleur wint?</p>
+    </div></div>
+    <div class="step" data-v="cloud box flow chips bias money"><div class="card">
+      <p>Waarom? Platforms verdienen geld met advertenties. Hoe langer jij scrolt, hoe meer advertenties je ziet <span class="th">(aandachtseconomie)</span>.</p>
+    </div></div>
+    <div class="step" data-v="cloud box flow chips bias money question"><div class="card">
+      <p>Het algoritme vraagt dus niet: <em>is dit waar?</em> Het vraagt: <strong>houdt dit je vast?</strong> <span class="th">(engagement-gedreven logica, Laufer &amp; Nissenbaum, 2023)</span></p>
+    </div></div>
+    <div class="step" data-v="cloud box flow chips bias money question"><div class="card card--question">
+      <p>Bij Noor en Daan maakte het algoritme zo twee heel verschillende keuzes.</p>
+      <p>Hoe snel gaat dat? <strong>Probeer het zelf.</strong></p>
+    </div></div>
+  </div>
+</section>
+
+<!-- ===================== INTERMEZZO: JOUW FEED ===================== -->
+<section id="feedgame" class="feedgame">
+  <div class="feedgame__intro">
+    <p class="block-label">Intermezzo · Doe het zelf</p>
+    <h2>Jouw feed</h2>
+    <p>Reageer op 8 berichten zoals jij dat zou doen. Het algoritme kijkt mee.</p>
+  </div>
+  <div class="feedgame__wrap">
+    <div class="phone phone--game">
+      <div class="phone__top">Jouw feed</div>
+      <ul class="feed feed--game" aria-live="polite"></ul>
+    </div>
+    <div class="feedgame__side">
+      <div class="heat">
+        <span>Hoe fel is je feed?</span>
+        <div class="heat__bar"><i></i></div>
+        <div class="heat__labels"><small>rustig</small><small>woedend</small></div>
+      </div>
+      <p class="feedgame__count">Bericht <b>1</b> van 8</p>
+      <div class="feedgame__result" hidden>
+        <p class="feedgame__verdict"></p>
+        <p>Het algoritme beloont <strong>elke</strong> reactie, zelfs doorscrollen. Voor het platform is kijktijd kijktijd <span class="th">(engagement-gedreven logica, Laufer &amp; Nissenbaum, 2023)</span>.</p>
+        <p>Maar wat betekent dit voor een hele samenleving? Daarvoor gaan we naar Castells.</p>
+        <button type="button" class="feedgame__again">↺ Opnieuw</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== HOOFDSTUK 3 ===================== -->
+<section id="h3" class="chapter">
+  <p class="chapter__num">3</p>
+  <h2 class="chapter__title">De netwerksamenleving</h2>
+  <p class="chapter__q">Hoe algoritmes tegenstellingen versterken.</p>
+  <p class="exam exam--chapter">Tentamenvraag: hoe versterken algoritmes tegenstellingen in de samenleving met behulp van amplificatie? Gebruik het begrip netwerksamenleving.</p>
+</section>
+
+<section id="amplificatie" class="scrolly">
+  <div class="stage">
+    <div class="stage__inner flow-stage">
+      <canvas class="flow-canvas" aria-label="Animatie: boze berichten worden groter en sneller, rustige feiten zakken weg"></canvas>
+      <div class="meters">
+        <div class="meter"><span>schermtijd</span><b data-meter="time">0 min</b></div>
+        <div class="meter"><span>advertentie-inkomsten</span><b data-meter="money">€ 0</b></div>
+      </div>
+      <div class="react">
+        <button type="button" data-react="rage">😡 Reageer boos</button>
+        <button type="button" data-react="fact">📊 Deel een feit</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="steps">
+    <div class="step" data-v="amp:0 places:0 binary:0"><div class="card">
+      <p>Het algoritme kiest dus wat jij ziet. Maar waar gebeurt dat precies? En wat doet het met een hele samenleving?</p>
+      <p>Daarvoor gebruiken we de socioloog <strong>Manuel Castells</strong>. Hij noemt onze tijd de <strong>netwerksamenleving</strong>: een samenleving die draait op digitale netwerken <span class="th">(Network Society, Castells, 2004)</span>.</p>
+    </div></div>
+    <div class="step" data-v="amp:0 places:1 binary:0"><div class="card">
+      <p>Castells zegt: we leven in twee soorten ruimte tegelijk. De eerste ken je: je huis, de bank, de straat. Daar ontmoet je mensen echt <span class="th">(Space of Places)</span>.</p>
+    </div></div>
+    <div class="step" data-v="amp:0 places:.4 flows:1 binary:0"><div class="card">
+      <p>De tweede ruimte zie je niet. Het is de stroom van data die over alles heen ligt: berichten, filmpjes, likes. Dáár wordt bepaald wat er rondgaat <span class="th">(Space of Flows)</span>.</p>
+    </div></div>
+    <div class="step" data-v="amp:0 places:1 flows:1 binary:0"><div class="card">
+      <p>Noor en Daan zitten samen in de ruimte van plaatsen: op de bank. Maar in de ruimte van stromen zitten ze op een heel andere plek.</p>
+    </div></div>
+    <div class="step" data-v="amp:0 places:.3 binary:1"><div class="card">
+      <p>Netwerken werken volgens Castells met een simpele regel: je hoort erbij of niet. <strong>Erin of eruit</strong> <span class="th">(binaire logica van in- en uitsluiting, Castells)</span>.</p>
+    </div></div>
+    <div class="step" data-v="amp:.3 places:.2 binary:.5"><div class="card">
+      <p>Het algoritme is de poortwachter in die stroom. Het bepaalt welke berichten doorstromen en welke stranden.</p>
+      <p>Het vergroten van het bereik van sommige berichten heet <strong>algoritmische amplificatie</strong> <span class="th">(Laufer &amp; Nissenbaum, 2023)</span>.</p>
+    </div></div>
+    <div class="step" data-v="amp:.5 places:.2 binary:.4 meters"><div class="card">
+      <p>Je zag het in hoofdstuk 2: het algoritme stuurt op aandacht. Dus worden berichten opgehoogd die mensen vasthouden.</p>
+      <p>Volgens Laufer &amp; Nissenbaum zijn dat vaak berichten die kort, simpel, omstreden of fel zijn. Of ze kloppen, is bijzaak <span class="th">(engagement-gedreven logica)</span>.</p>
+    </div></div>
+    <div class="step" data-v="amp:.68 places:.2 binary:.4 meters labels"><div class="card">
+      <p><strong>Tommaso Venturini</strong> legt uit waarom juist boosheid wint. Online communicatie lijkt weer op praten: snel, emotioneel en vluchtig. Net als in culturen zonder schrift <span class="th">(secundaire oraliteit, Venturini, 2021)</span>.</p>
+    </div></div>
+    <div class="step" data-v="amp:.85 places:.2 binary:.4 meters labels" data-slam="OUTRAGE"><div class="card">
+      <p>In zo'n snelle stroom valt alleen het felste op. Berichten die schrik of woede opwekken, gaan verder en sneller. Venturini noemt dat de brandstof van de aandachtseconomie <span class="th">(Venturini, 2021)</span>. In één woord…</p>
+    </div></div>
+    <div class="step" data-v="amp:1 places:.2 binary:.4 meters labels react"><div class="card">
+      <p>Zo ontstaat een vliegwiel. Een boos bericht krijgt reacties. Het algoritme ziet die reacties en laat het aan nóg meer mensen zien. Die worden ook boos <span class="th">(zelfversterkende amplificatie, Laufer &amp; Nissenbaum)</span>.</p>
+      <p class="hint">Probeer het: klik op <em>😡 Reageer boos</em> of <em>📊 Deel een feit</em>.</p>
+    </div></div>
+    <div class="step" data-v="amp:1 places:.2 binary:.4 meters labels react"><div class="card card--answer">
+      <p class="answer-label">Antwoord op de tentamenvraag</p>
+      <p>In de netwerksamenleving bepaalt de ruimte van stromen wat we zien <span class="th">(Castells)</span>. Algoritmes beslissen in die stroom wat erin mag en wat eruit gaat.</p>
+      <p>Omdat ze sturen op aandacht, maken ze boze en polariserende berichten groter <span class="th">(amplificatie, Laufer &amp; Nissenbaum)</span> en zakken rustige feiten weg <span class="th">(Venturini)</span>.</p>
+      <p>Zo lijken tegenstellingen groter en feller dan ze zijn. Mensen op dezelfde bank drijven uit elkaar.</p>
+    </div></div>
+  </div>
+</section>
+
+<!-- ===================== HOOFDSTUK 4 ===================== -->
+<section id="h4" class="chapter">
+  <p class="chapter__num">4</p>
+  <h2 class="chapter__title">Het scherm is geen raam</h2>
+  <p class="chapter__q">Waarom technologie niet neutraal is.</p>
+  <p class="exam exam--chapter">Tentamenvraag: leg uit hoe technologie niet neutraal is en je blik op de wereld verandert.</p>
+</section>
+
+<section id="neutraal" class="scrolly">
+  <div class="stage">
+    <div class="stage__inner lens-stage">
+      <ol class="tiles">
+        <li class="tile" data-t="1"><b>1</b><span>Heidegger</span><small>het kader</small></li>
+        <li class="tile" data-t="2"><b>2</b><span>McLuhan</span><small>het medium</small></li>
+        <li class="tile" data-t="3"><b>3</b><span>Mensinga</span><small>het filter</small></li>
+      </ol>
+      <div class="lens">
+        <svg class="scene" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-label="Een straat gezien door een raam">
+          <rect width="400" height="260" class="scene__sky"/>
+          <circle cx="330" cy="50" r="22" class="scene__sun"/>
+          <g class="scene__houses">
+            <rect x="20" y="110" width="70" height="100"/><polygon points="20,110 55,78 90,110"/>
+            <rect x="110" y="95" width="80" height="115"/><polygon points="110,95 150,62 190,95"/>
+            <rect x="210" y="120" width="60" height="90"/><polygon points="210,120 240,92 270,120"/>
+            <rect x="290" y="100" width="90" height="110"/><polygon points="290,100 335,70 380,100"/>
+          </g>
+          <rect y="210" width="400" height="50" class="scene__street"/>
+          <g class="scene__people">
+            <circle cx="70" cy="222" r="6"/><rect x="66" y="228" width="8" height="18" rx="3"/>
+            <circle cx="170" cy="222" r="6"/><rect x="166" y="228" width="8" height="18" rx="3"/>
+            <circle cx="250" cy="222" r="6"/><rect x="246" y="228" width="8" height="18" rx="3"/>
+            <circle cx="340" cy="222" r="6"/><rect x="336" y="228" width="8" height="18" rx="3"/>
+          </g>
+        </svg>
+        <div class="crack" aria-hidden="true"></div>
+        <div class="tint" aria-hidden="true"></div>
+        <div class="reserve reserve--nature" aria-hidden="true">
+          <div><i>🌊</i><span>rivier → stroom</span></div>
+          <div><i>🌲</i><span>bos → hout</span></div>
+          <div><i>⛰️</i><span>berg → grondstof</span></div>
+          <div><i>🐄</i><span>koe → melk</span></div>
+          <div><i>👤</i><span>mens → personeel</span></div>
+          <div><i>⏰</i><span>tijd → productie</span></div>
+        </div>
+        <div class="reserve reserve--you" aria-hidden="true">
+          <div><i>👤</i><span>jij → 12 sec kijktijd</span></div>
+          <div><i>👤</i><span>jij → klikt op 😡</span></div>
+          <div><i>👤</i><span>jij → € 0,03</span></div>
+          <div><i>👤</i><span>jij → 2 uur per dag</span></div>
+          <div><i>👤</i><span>jij → deelt bij angst</span></div>
+          <div><i>👤</i><span>jij → € 0,05</span></div>
+        </div>
+        <svg class="glasses" viewBox="0 0 400 260" preserveAspectRatio="none" aria-hidden="true">
+          <path fill-rule="evenodd" d="M0 0H400V260H0Z M40 130a75 70 0 1 0 150 0a75 70 0 1 0 -150 0Z M210 130a75 70 0 1 0 150 0a75 70 0 1 0 -150 0Z"/>
+          <path d="M190 120 q10 -14 20 0" class="glasses__bridge"/>
+        </svg>
+      </div>
+      <div class="lens-caption"></div>
+    </div>
+  </div>
+
+  <div class="steps">
+    <div class="step" data-v="t:0 all" data-cap="Drie lagen: kader · medium · filter"><div class="card">
+      <p>Algoritmes kiezen dus wat we zien. Maar veranderen ze ook <strong>hoe</strong> we kijken?</p>
+      <p>Drie denkers helpen ons dat te begrijpen. Elk voegt een laag toe: een <strong>kader</strong>, een <strong>medium</strong> en een <strong>filter</strong>.</p>
+    </div></div>
+    <div class="step" data-v="t:0" data-cap="Een raam naar de wereld?"><div class="card">
+      <p>We beginnen bij een gewoon raam. Zo denken we vaak over techniek: het laat de wereld zien zoals hij is.</p>
+      <p>Een telefoon is dan gewoon een hulpmiddel. Wat je ermee doet, bepaal je zelf.</p>
+    </div></div>
+    <div class="step" data-v="t:1" data-cap="Laag 1 · Heidegger"><div class="card">
+      <p class="layer-label">Laag 1 van 3 · het kader</p>
+      <p>De Duitse filosoof <strong>Martin Heidegger</strong> dacht daar anders over. In 1954 schreef hij een beroemd essay over techniek <span class="th">(Die Frage nach der Technik, Heidegger, 1954)</span>.</p>
+    </div></div>
+    <div class="step" data-v="t:1" data-cap="Laag 1 · Heidegger"><div class="card">
+      <p>Hij zegt: techniek is wel een hulpmiddel, maar dat is niet het hele verhaal. Wie techniek <strong>neutraal</strong> noemt, wordt juist blind voor wat techniek met ons doet <span class="th">(niet-neutraliteit van techniek, Heidegger)</span>.</p>
+    </div></div>
+    <div class="step" data-v="t:1 frame" data-cap="Techniek zet een kader om de wereld"><div class="card">
+      <p>Volgens Heidegger is moderne techniek vooral een <strong>manier van kijken</strong>. Het zet een kader om de wereld. Hij noemt dat <em>Gestell</em> <span class="th">(Gestell / Enframing)</span>.</p>
+    </div></div>
+    <div class="step" data-v="t:1 frame reserve:nature" data-cap="Alles wordt iets om te gebruiken"><div class="card">
+      <p>Binnen dat kader zien we alles als iets wat je kunt <strong>gebruiken</strong>. Een rivier is dan niet meer gewoon een rivier, maar een bron van stroom. Een bos is een stapel hout. Een mens is personeel.</p>
+    </div></div>
+    <div class="step" data-v="t:1 frame reserve:nature" data-cap="Bestand: een voorraad die klaarstaat"><div class="card">
+      <p>Heidegger noemt dat <em>Bestand</em>: alles wordt een <strong>voorraad</strong> die klaarstaat om gebruikt te worden, net als spullen in een magazijn <span class="th">(Bestand / standing-reserve)</span>.</p>
+    </div></div>
+    <div class="step" data-v="t:1 frame reserve:you" data-cap="Voor een app ben jij de voorraad"><div class="card">
+      <p>Kijk nu met die bril naar een app. Voor het platform ben jij ook een voorraad: van aandacht, kliks en data. Jouw kijktijd wordt verkocht aan adverteerders <span class="th">(eigen toepassing van Heidegger op algoritmes)</span>.</p>
+    </div></div>
+    <div class="step" data-v="t:2 frame phoneish" data-cap="Laag 2 · McLuhan"><div class="card">
+      <p class="layer-label">Laag 2 van 3 · het medium</p>
+      <p>De tweede denker is <strong>Marshall McLuhan</strong>, een Canadese mediatheoreticus. In 1964 schreef hij: <strong>“The medium is the message”</strong> <span class="th">(McLuhan, Understanding Media, 1964)</span>.</p>
+    </div></div>
+    <div class="step" data-v="t:2 frame phoneish" data-cap="Het medium zelf verandert ons"><div class="card">
+      <p>Hij bedoelt: het gaat niet alleen om <em>wat</em> er in een medium staat. Het medium zelf verandert hoe we leven. De smartphone verandert hoe we nieuws krijgen: altijd, overal en in korte stukjes.</p>
+    </div></div>
+    <div class="step" data-v="t:2 frame phoneish village" data-cap="Eén dorp… maar twee straten"><div class="card">
+      <p>McLuhan voorspelde ook dat elektronische media de wereld één groot dorp zouden maken <span class="th">(Global Village)</span>. Maar kijk naar Noor en Daan: zelfde dorp, andere straten.</p>
+    </div></div>
+    <div class="step" data-v="t:3 frame phoneish tint" data-cap="Laag 3 · Mensinga"><div class="card">
+      <p class="layer-label">Laag 3 van 3 · het filter</p>
+      <p>De derde denker is <strong>Albert Mensinga</strong>. In 2025 schreef hij een reactie op McLuhan: <strong>“The filter is the message”</strong> <span class="th">(Mensinga, 2025)</span>.</p>
+    </div></div>
+    <div class="step" data-v="t:3 frame phoneish tint" data-cap="Het filter kleurt wat je ziet"><div class="card">
+      <p>Zijn punt: er zijn nu zóveel berichten, dat niet het medium het verschil maakt. Het verschil zit in het <strong>filter</strong> dat bepaalt wat je ziet. En dat filter is het algoritme uit hoofdstuk 2.</p>
+    </div></div>
+    <div class="step" data-v="t:3 frame phoneish tint glasses" data-cap="Een tweede werkelijkheid"><div class="card">
+      <p>Daardoor draagt iedereen volgens Mensinga een <strong>tweede werkelijkheid</strong> met zich mee: een wereld op maat die altijd bij je is. Het filter laat vooral zien wat je al denkt, en haalt twijfel weg <span class="th">(het filter als comfortzone, Mensinga)</span>.</p>
+    </div></div>
+    <div class="step" data-v="t:3 frame phoneish tint glasses" data-cap=""><div class="card card--big">
+      <p>Wat jij ziet, wordt <em>jouw waarheid.</em></p>
+    </div></div>
+    <div class="step" data-v="t:4 frame phoneish tint glasses all" data-cap="Kader · medium · filter"><div class="card card--answer">
+      <p class="answer-label">Antwoord op de tentamenvraag</p>
+      <p>Technologie is geen neutraal raam naar de wereld. Ze verandert onze blik in drie lagen:</p>
+      <ul>
+        <li><strong>Kader:</strong> techniek laat alles zien als bruikbare voorraad, ook jou <span class="th">(Gestell en Bestand, Heidegger)</span>.</li>
+        <li><strong>Medium:</strong> de vorm van het medium verandert hoe we leven en denken <span class="th">(The medium is the message, McLuhan)</span>.</li>
+        <li><strong>Filter:</strong> het algoritme kiest welk stuk wereld we zien <span class="th">(The filter is the message, Mensinga)</span>.</li>
+      </ul>
+      <p class="transition">Maar als iedereen een eigen werkelijkheid heeft, wat gebeurt er dan met een samenleving?</p>
+    </div></div>
+  </div>
+</section>
+
+<!-- ===================== HOOFDSTUK 5 ===================== -->
+<section id="h5" class="chapter">
+  <p class="chapter__num">5</p>
+  <h2 class="chapter__title">Uit elkaar</h2>
+  <p class="chapter__q">Wat dit doet met vertrouwen.</p>
+</section>
+
+<section id="erosie" class="scrolly">
+  <div class="stage">
+    <div class="stage__inner net-stage">
+      <canvas class="net-canvas" aria-label="Netwerkkaart van een samenleving die uiteenvalt in losse bubbels"></canvas>
+      <svg class="crackline" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M50 0 L46 14 L54 26 L44 40 L56 52 L47 66 L55 80 L49 100"/>
+        <path d="M46 14 L30 20 L22 30"/>
+        <path d="M56 52 L72 56 L84 70"/>
+        <path d="M47 66 L32 74"/>
+      </svg>
+      <div class="whack-count"><b>0</b> weggeslagen · <b>0</b> nieuwe</div>
+      <aside class="dw-card">
+        <p class="dw-card__src">Casus · VS-verkiezingen 2024 · DW</p>
+        <p class="dw-card__num" data-count="2000000000">0</p>
+        <p class="dw-card__txt">weergaven van valse of misleidende verkiezingsposts van Elon Musk op X <span class="th">(Steffen, DW, 2024, naar CCDH)</span></p>
+      </aside>
+    </div>
+  </div>
+
+  <div class="steps">
+    <div class="step" data-v="net:base"><div class="card">
+      <p>Dit is een samenleving als netwerk. Elke stip is een mens. De lijnen zijn contacten. In het midden staan de <strong>ankers</strong> die iedereen deelt: wetenschap, journalistiek, rechtspraak en de verkiezingsuitslag.</p>
+    </div></div>
+    <div class="step" data-v="net:symptom"><div class="card">
+      <p>Je zou denken: het probleem is nepnieuws. Haal de foute berichten weg en klaar.</p>
+      <p>Maar volgens <strong>Laufer &amp; Nissenbaum</strong> is een nepbericht maar een <strong>symptoom</strong>. De echte ziekte zit dieper <span class="th">(Algorithmic Displacement of Social Trust, 2023)</span>.</p>
+    </div></div>
+    <div class="step" data-v="net:whack whack"><div class="card">
+      <p>Platforms geven miljarden uit om slechte berichten weg te halen. Laufer &amp; Nissenbaum vergelijken dat met <strong>whack-a-mole</strong>.</p>
+      <p class="hint">Probeer het: klik op de rode stippen.</p>
+    </div></div>
+    <div class="step" data-v="net:whack whack"><div class="card">
+      <p>Merk je het? Sla je er één weg, dan komen er nieuwe. Want het algoritme dat ze groot maakt, blijft gewoon draaien <span class="th">(Laufer &amp; Nissenbaum)</span>.</p>
+    </div></div>
+    <div class="step" data-v="net:process"><div class="card">
+      <p>Wat is dan de ziekte? Een samenleving heeft <strong>processen</strong> om te bepalen wat waar is. Journalisten die bronnen checken. Wetenschappers die elkaars werk controleren. Regels voor het tellen van stemmen <span class="th">(epistemische processen, Laufer &amp; Nissenbaum)</span>.</p>
+    </div></div>
+    <div class="step" data-v="net:process"><div class="card">
+      <p>Die processen zijn in honderden jaren gegroeid. Ze geven ons een <strong>reden om te vertrouwen</strong>, ook als we iets niet zelf kunnen nagaan.</p>
+    </div></div>
+    <div class="step" data-v="net:invasive"><div class="card">
+      <p>Algoritmes duwen die processen langzaam opzij. Laufer &amp; Nissenbaum vergelijken ze met een <strong>invasieve soort</strong>: een plant die andere planten verstikt.</p>
+      <p>Het algoritme neemt de plek in van de krant en de encyclopedie. Maar het doel is geen waarheid. Het doel is aandacht.</p>
+    </div></div>
+    <div class="step" data-v="net:dw dw"><div class="card">
+      <p>Een echt voorbeeld: de Amerikaanse verkiezingen van 2024. Er gingen veel valse berichten rond over beide kandidaten <span class="th">(Steffen, DW, 2024)</span>.</p>
+    </div></div>
+    <div class="step" data-v="net:dw dw"><div class="card">
+      <p>Onderzoekers telden dat misleidende posts van Elon Musk over de verkiezingen <strong>2 miljard keer</strong> waren bekeken <span class="th">(Steffen, DW, naar CCDH)</span>.</p>
+    </div></div>
+    <div class="step" data-v="net:dw2 dw"><div class="card">
+      <p>Veranderde dat hoe mensen stemden? Volgens de experts is dat niet zeker. Wel versterkte het wat mensen al geloofden <span class="th">(Steffen, DW)</span>.</p>
+    </div></div>
+    <div class="step" data-v="net:trust"><div class="card">
+      <p>Volgens onderzoeker Katja Muñoz is het echte doel van desinformatie iets anders: het <strong>vertrouwen</strong> in media en democratie verzwakken <span class="th">(Muñoz, in Steffen, DW)</span>.</p>
+      <p>Wie overal rommel ziet, gelooft niemand meer. Influencers en podcasters vullen het gat.</p>
+    </div></div>
+    <div class="step" data-v="net:trust2"><div class="card">
+      <p>Laufer &amp; Nissenbaum gebruiken hiervoor een oud verhaal. Mensen bouwden samen een toren tot in de hemel. Tot ze ineens allemaal een andere taal spraken en elkaar niet meer begrepen…</p>
+    </div></div>
+    <div class="step" data-v="net:babel crack" data-slam="BABEL"><div class="card">
+      <p>Een moderne <strong>Toren van Babel</strong>. Groepen zijn het niet meer oneens over meningen, maar over feiten. Er is geen <strong>gedeelde basis</strong> meer <span class="th">(Laufer &amp; Nissenbaum, 2023)</span>.</p>
+    </div></div>
+    <div class="step" data-v="net:who crack"><div class="card">
+      <p>Terug naar Noor en Daan. Het probleem is niet alleen dat Daan nepnieuws ziet. Het probleem is dat ze samen geen bron meer hebben die ze allebei vertrouwen.</p>
+    </div></div>
+    <div class="step" data-v="net:who crack"><div class="card card--big">
+      <p>Dát is de erosie van <em>sociale hechtheid.</em></p>
+      <p class="sub">Niet minder informatie, maar minder gedeelde werkelijkheid. En minder vertrouwen in elkaar.</p>
+    </div></div>
+  </div>
+</section>
+
+<!-- ===================== HOOFDSTUK 6 ===================== -->
+<section id="h6" class="chapter">
+  <p class="chapter__num">6</p>
+  <h2 class="chapter__title">Bruggen bouwen</h2>
+  <p class="chapter__q">Wat we eraan kunnen doen.</p>
+</section>
+
+<section id="herstel" class="scrolly">
+  <div class="stage">
+    <div class="stage__inner net-stage">
+      <canvas class="net-canvas" aria-label="Netwerkkaart waarin de bubbels weer bruggen bouwen"></canvas>
+      <div class="finale">
+        <p>Het filter is de boodschap.<br><em>Maar wij kiezen nog steeds wat we ermee doen.</em></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="steps">
+    <div class="step" data-v="net:h0"><div class="card">
+      <p>Is dit onvermijdelijk? <strong>Nee.</strong> Algoritmes zijn door mensen gemaakt. Dus mensen kunnen ze ook anders maken.</p>
+    </div></div>
+    <div class="step" data-v="net:h0"><div class="card">
+      <p class="layer-label">Wat we zagen</p>
+      <ul class="recap">
+        <li>Een algoritme kiest wat jij ziet, en stuurt op aandacht <span class="th">(Laufer &amp; Nissenbaum)</span>.</li>
+        <li>In de netwerksamenleving vergroot het tegenstellingen <span class="th">(Castells; amplificatie; Venturini)</span>.</li>
+        <li>Het verandert hoe we kijken: kader, medium, filter <span class="th">(Heidegger; McLuhan; Mensinga)</span>.</li>
+        <li>En het sloopt het vertrouwen dat ons bij elkaar houdt <span class="th">(Laufer &amp; Nissenbaum; Steffen/DW)</span>.</li>
+      </ul>
+    </div></div>
+    <div class="step" data-v="net:h2"><div class="card">
+      <p class="todo">1 · Kijk kritisch</p>
+      <p>Weet dat je feed een filter is en geen raam. Vraag bij een bericht niet alleen <em>klopt dit?</em>, maar ook: <strong>waarom zie ik dit, en waarom nu?</strong> <span class="th">(kritische media- en AI-geletterdheid)</span></p>
+    </div></div>
+    <div class="step" data-v="net:h3"><div class="card">
+      <p class="todo">2 · Bescherm de processen</p>
+      <p>Steun wat ons helpt de waarheid te vinden: journalistiek met bronnen, factcheckers, wetenschap en onderwijs. Algoritmes mogen helpen, maar ze mogen die processen niet verdringen <span class="th">(Laufer &amp; Nissenbaum)</span>.</p>
+    </div></div>
+    <div class="step" data-v="net:h4"><div class="card">
+      <p class="todo">3 · Ontwerp anders</p>
+      <p>Een algoritme kan op meer sturen dan schermtijd. Bijvoorbeeld op betrouwbaarheid, verschillende kanten van een verhaal, en verbinding tussen groepen <span class="th">(algoritmes op basis van publieke waarden / value-sensitive design)</span>.</p>
+    </div></div>
+    <div class="step" data-v="net:h5 build"><div class="card">
+      <p>McLuhan droomde van een <strong>Global Village</strong> <span class="th">(McLuhan)</span>. Dat dorp kan er nog komen. Maar dan moeten we zelf bruggen bouwen: tussen bubbels, tussen bronnen, en tussen mensen op dezelfde bank.</p>
+      <button type="button" class="build-btn">🌉 Bouw een brug</button>
+      <p class="hint build-count"></p>
+    </div></div>
+    <div class="step step--final" data-v="net:h5 finale"><div class="card card--ghost" aria-hidden="true"></div></div>
+  </div>
+</section>
+
+<!-- ===================== BRONNEN ===================== -->
+<footer id="bronnen" class="sources">
+  <h2>Bronnen</h2>
+  <ul>
+    <li>Castells, M. (2004). Informationalism, networks, and the network society: A theoretical blueprint. In M. Castells (Red.), <em>The network society: A cross-cultural perspective</em>. Edward Elgar.</li>
+    <li>Heidegger, M. (1977). <em>The question concerning technology</em> (W. Lovitt, Vert.). Harper &amp; Row. (Oorspronkelijk werk gepubliceerd 1954)</li>
+    <li>Laufer, B., &amp; Nissenbaum, H. (2023, 29 november). <em>Algorithmic displacement of social trust</em>. Knight First Amendment Institute.</li>
+    <li>McLuhan, M. (1964). <em>Understanding media: The extensions of man</em>. McGraw-Hill.</li>
+    <li>Mensinga, A. (2025, 15 juni). <em>The filter is the message</em> [Blog].</li>
+    <li>Steffen, S. (2024). <em>Fact check: Disinformation's impact on the US election</em>. Deutsche Welle.</li>
+    <li>Venturini, T. (2021). Online conspiracy theories, digital platforms and secondary orality: Toward a sociology of online monsters. <em>Theory, Culture &amp; Society</em> (preprint).</li>
+  </ul>
+  <p class="sources__note">De casus van Noor en Daan, de verkiezingsavond en de berichten in de feeds zijn verzonnen. De cijfers in hoofdstuk 5 komen uit Steffen (DW, 2024).</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
